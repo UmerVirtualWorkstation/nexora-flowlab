@@ -1,0 +1,31 @@
+VALIDATION - SMART PRODUCTION LINE LAB / PYTHON EDITION
+======================================================
+
+Python checks: 14 unittest methods passed.
+- Includes conservation, buffer/WIP bounds and processing-time accounting
+  across 192 combinations of buffers, WIP caps, workers, variation and arrivals.
+- Baseline: 50 completed units; average WIP 7.520833; average flow 8.198333 min.
+- Fixture + WIP cap 5: 70 completed units; average WIP 2.452778.
+- API routes, static assets, malformed requests, and unknown routes checked.
+
+Original JavaScript vs Python: 36 scenarios matched.
+- All reported metrics matched within numerical tolerance.
+- All replay frame queues, WIP, completed counts, server modes and job IDs matched.
+- Includes variable cycle times, zero buffers, parallel workers, and WIP caps.
+
+Browser checks on the Python-backed edition:
+- Original page, CSS and JS load; Python connection status becomes connected.
+- Preparation time 110 sec, arrivals 96/hr, and zero buffers give 31 units/hr;
+  line constraint moves to preparation.
+- Balanced-line demonstration gives 70 units vs the 50-unit baseline.
+- WIP cap 1 is identified as a release constraint; output falls to 29 units/hr.
+- Replay starts from an empty system while full-run metric cards remain visible.
+
+Archive validation:
+- RAR 4 stored entries (no external RAR compressor required).
+- Every archive entry is checked against the source bytes with libarchive.
+- Runtime caches and internal preview adapters are excluded.
+
+Platform note: Python/backend/browser tests were run on Linux. The Windows
+launcher uses standard py/python commands, but was not executed on Windows here.
+No third-party Python dependencies or internet resources are used by the app.
